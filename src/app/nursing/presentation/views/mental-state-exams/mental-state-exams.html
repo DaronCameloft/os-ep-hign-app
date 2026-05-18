@@ -1,0 +1,92 @@
+<section class="mental-state-exams-view" aria-labelledby="mental-state-exams-title">
+  <header class="view-header">
+    <div>
+      <h1 id="mental-state-exams-title">
+        Mental State Exams
+      </h1>
+
+      <p>
+        Review patient mental state exam scores and related examiner information.
+      </p>
+    </div>
+
+    <button
+      mat-raised-button
+      color="primary"
+      type="button"
+      (click)="reload()"
+      [attr.aria-label]="'mentalStateExams.reload' | translate">
+      {{ 'mentalStateExams.reload' | translate }}
+    </button>
+  </header>
+
+  @if (nursingStore.loading()) {
+    <mat-card class="state-card">
+      <mat-card-content>
+        <p>Loading mental state exams...</p>
+      </mat-card-content>
+    </mat-card>
+  }
+
+  @if (nursingStore.error()) {
+    <mat-card class="state-card error-card">
+      <mat-card-content>
+        <p>{{ nursingStore.error() }}</p>
+      </mat-card-content>
+    </mat-card>
+  }
+
+  @if (!nursingStore.loading() && !nursingStore.error() && nursingStore.mentalStateExams().length === 0) {
+    <mat-card class="state-card">
+      <mat-card-content>
+        <p>No mental state exams found.</p>
+      </mat-card-content>
+    </mat-card>
+  }
+
+  @if (!nursingStore.loading() && !nursingStore.error() && nursingStore.mentalStateExams().length > 0) {
+    <div class="exam-grid">
+      @for (exam of nursingStore.mentalStateExams(); track exam.id) {
+        <mat-card class="exam-card">
+          <img
+            mat-card-image
+            [src]="exam.patient?.photoUrl || fallbackPatientPhotoUrl"
+            [alt]="exam.patient?.fullName || 'Patient photo'"
+            class="patient-photo"
+          />
+
+          <mat-card-content class="exam-content">
+            <h2>
+              {{ exam.patient?.fullName || 'Unknown patient' }}
+            </h2>
+
+            <p>
+              <strong>Birth date:</strong>
+              {{ exam.patient?.birthDate | date: 'mediumDate' }}
+            </p>
+
+            <p>
+              <strong>Exam date:</strong>
+              {{ exam.examDate | date: 'mediumDate' }}
+            </p>
+
+            <p>
+              <strong>Examiner:</strong>
+              {{ exam.examiner?.fullName || 'Unknown examiner' }}
+            </p>
+
+            <p>
+              <strong>NPI:</strong>
+              {{ exam.examiner?.nationalProviderIdentifier || 'N/A' }}
+            </p>
+
+            <div class="score-box" aria-label="Total score">
+              <span>Total score</span>
+              <strong>{{ exam.totalScore }}</strong>
+            </div>
+          </mat-card-content>
+        </mat-card>
+      }
+    </div>
+  }
+</section>

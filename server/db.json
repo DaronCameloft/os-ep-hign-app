@@ -1,0 +1,98 @@
+{
+  "examiners": [
+    {
+      "id": 1,
+      "firstName": "Emily",
+      "lastName": "Carter",
+      "nationalProviderIdentifier": "NPI-1002457812"
+    },
+    {
+      "id": 2,
+      "firstName": "Michael",
+      "lastName": "Anderson",
+      "nationalProviderIdentifier": "NPI-1003894521"
+    },
+    {
+      "id": 3,
+      "firstName": "Sophia",
+      "lastName": "Martinez",
+      "nationalProviderIdentifier": "NPI-1007845123"
+    }
+  ],
+  "patients": [
+    {
+      "id": 1,
+      "firstName": "Robert",
+      "lastName": "Williams",
+      "photoUrl": "https://randomuser.me/api/portraits/men/75.jpg",
+      "birthDate": "1945-04-12"
+    },
+    {
+      "id": 2,
+      "firstName": "Margaret",
+      "lastName": "Johnson",
+      "photoUrl": "https://randomuser.me/api/portraits/women/68.jpg",
+      "birthDate": "1939-09-25"
+    },
+    {
+      "id": 3,
+      "firstName": "Charles",
+      "lastName": "Brown",
+      "photoUrl": "https://randomuser.me/api/portraits/men/64.jpg",
+      "birthDate": "1950-01-30"
+    },
+    {
+      "id": 4,
+      "firstName": "Patricia",
+      "lastName": "Davis",
+      "photoUrl": "https://randomuser.me/api/portraits/women/72.jpg",
+      "birthDate": "1942-07-18"
+    }
+  ],
+  "mental-state-exams": [
+    {
+      "id": 1,
+      "patientId": 1,
+      "examinerId": 1,
+      "examDate": "2026-03-10",
+      "orientationScore": 8,
+      "registrationScore": 3,
+      "attentionAndCalculationScore": 4,
+      "recallScore": 2,
+      "languageScore": 8
+    },
+    {
+      "id": 2,
+      "patientId": 2,
+      "examinerId": 2,
+      "examDate": "2026-03-12",
+      "orientationScore": 6,
+      "registrationScore": 2,
+      "attentionAndCalculationScore": 3,
+      "recallScore": 1,
+      "languageScore": 6
+    },
+    {
+      "id": 3,
+      "patientId": 3,
+      "examinerId": 1,
+      "examDate": "2026-03-15",
+      "orientationScore": 9,
+      "registrationScore": 3,
+      "attentionAndCalculationScore": 5,
+      "recallScore": 3,
+      "languageScore": 9
+    },
+    {
+      "id": 4,
+      "patientId": 4,
+      "examinerId": 3,
+      "examDate": "2026-03-20",
+      "orientationScore": 7,
+      "registrationScore": 3,
+      "attentionAndCalculationScore": 4,
+      "recallScore": 2,
+      "languageScore": 7
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+<section class="home-view" aria-labelledby="home-title">
+  <mat-card class="hero-card">
+    <img
+      mat-card-image
+      [src]="heroImageUrl"
+      alt="Older adults receiving health care support"
+      class="hero-image"
+    />
+
+    <mat-card-content class="hero-content">
+      <h1 id="home-title">
+        {{ 'home.title' | translate }}
+      </h1>
+
+      <p>
+        {{ 'home.heroPhrase' | translate }}
+      </p>
+    </mat-card-content>
+  </mat-card>
+</section>

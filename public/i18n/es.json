@@ -1,0 +1,21 @@
+{
+  "option": {
+    "home": "Inicio",
+    "mentalStateExams": "Evaluaciones de Salud Mental"
+  },
+  "mentalStateExams": {
+    "reload": "Recargar"
+  },
+  "home": {
+    "title": "Hartford Institute for Geriatric Nursing",
+    "heroPhrase": "HIGN promueve la atención médica equitativa para los adultos mayores al educar a la fuerza laboral y a los futuros profesionales, informar las políticas, promover la investigación y brindar programas comunitarios."
+  },
+  "footer": {
+    "text": "Hartford Institute for Geriatric Nursing - Plataforma de Evaluaciones de Salud Mental"
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "message": "La ruta solicitada no fue encontrada:",
+    "button": "Volver a Inicio"
+  }
+}

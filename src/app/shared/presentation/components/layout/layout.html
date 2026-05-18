@@ -1,0 +1,28 @@
+<mat-toolbar class="toolbar" role="navigation" aria-label="Main navigation">
+  <a routerLink="/home" class="brand" aria-label="Go to Home">
+    <img
+      src="https://hign.org/sites/default/files/2022-01/HIGN-logo-1200.png"
+      alt="HIGN logo"
+      class="brand-logo"
+    />
+  </a>
+
+  <nav class="navigation" aria-label="Application navigation">
+    @for (option of options(); track option.link) {
+      <a
+        mat-button
+        [routerLink]="option.link"
+        routerLinkActive="active-link">
+        {{ option.label | translate }}
+      </a>
+    }
+  </nav>
+
+  <app-language-switcher />
+</mat-toolbar>
+
+<main class="main-content">
+  <router-outlet />
+</main>
+
+<app-footer-content />

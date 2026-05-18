@@ -1,0 +1,21 @@
+{
+  "option": {
+    "home": "Home",
+    "mentalStateExams": "Mental State Exams"
+  },
+  "mentalStateExams": {
+    "reload": "Reload"
+  },
+  "home": {
+    "title": "Hartford Institute for Geriatric Nursing",
+    "heroPhrase": "HIGN advances equitable health care for older adults by educating the workforce and future professionals, informing policy, advancing research, and providing community programs."
+  },
+  "footer": {
+    "text": "Hartford Institute for Geriatric Nursing - Mental State Exams Platform"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "message": "The requested route was not found:",
+    "button": "Return to Home"
+  }
+}
